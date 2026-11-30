@@ -1,13 +1,13 @@
 {
   "comment": "Official D2 release bundled into the pyd2 wheels. Hashes are of the release archives on GitHub (D2 publishes no checksum file). Updated by scripts/update_d2.py.",
-  "version": "v0.7.1",
+  "version": "v0.10.1",
   "url": "https://github.com/terrastruct/d2/releases/download/{version}/d2-{version}-{platform}.tar.gz",
   "sha256": {
-    "linux-amd64": "eb172adf59f38d1e5a70ab177591356754ffaf9bebb84e0ca8b767dfb421dad7",
-    "linux-arm64": "ce3a0b985a8f91335a826c254b3a88736fd81afcdd08b58f6c749d2add6864b0",
-    "macos-amd64": "b0178e8fdae72194d5a23aa6effd323378cc58ccd3b08d175ab80371c14e106f",
-    "macos-arm64": "80de85f3b0ac7d9569acac0780ed65dd994ea78969b6b230c58bbb2c6113465b",
-    "windows-amd64": "d289c2866221c618c9fc6efcd416ee8c16e122bd0100761aea51001e3c958f57",
-    "windows-arm64": "c7ebdc7b2f6df513b715d431762105386f7c702b0b2dddff2a500a032b1bba67"
+    "linux-amd64": "4a1660ec19c85ff359e7345524f4707bd9884fd891daeea656f5ff8640956403",
+    "linux-arm64": "028c6712ea58c40a909b448f1bbfa9fead88a07f16480bee3f6ed6db53ce2c8e",
+    "macos-amd64": "7a99bf82b7a98560236c5d0893edaf6117895d902d35d30749d5da53dcd019f5",
+    "macos-arm64": "2584f207ac2d8ccd8fb5caee1312e4dd88c8d4d00102641e3be144c9cd211bbe",
+    "windows-amd64": "4a5e0b0bae2214e431291c338c652b2fab4f0e943223faefc781161ac1903854",
+    "windows-arm64": "ce21ea13c5ce0acf34052028bada9dcdb8c1e8b94e9e6d8c6670ae6c785e516b"
   }
 }
